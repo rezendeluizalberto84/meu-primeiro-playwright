@@ -1,15 +1,15 @@
-## Cenários
-### Loja
-- Login: usuário correto, usuário bloqueado, usuário com problema, usuário vazio, usuario lento
-- Compra: adiciona produto no carrinho, abre o carrinho, preenche os dados de entrega, finaliza a compra
-### The-internet.heroku.app
-- Cenários de treino: checkbox e dropdown, upload de arquivo, alerta do navegador, nova aba, iframe, hover, arrastar e soltar, tabela pelo conteúdo, 
+## Meu primeiro projeto Playwright
+
+![Playwright Tests](https://github.com/rezendeluizalberto84/meu-primeiro-playwright/actions/workflows/playwright.yml/badge.svg)
+
+Testes de ponta a ponta da loja de treino sucedemo.com 
 
 ## Tecnologias
 Playwright, JavaScript, Page Object, fixtures, dados em JSON, GitHub Actions
 
-## Rodando
+## Instalação
 npm install
 npx playwright install
+
+## Rodando os testes
 npx playwright test
-npx playwright test --grep @smoke
